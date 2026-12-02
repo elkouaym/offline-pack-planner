@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Offline Pack Planner</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3ea;color:#202e29;font:17px/1.5 'DM Sans',system-ui,sans-serif}main{max-width:48rem;margin:auto;padding:2rem 1.2rem}h1{font:700 clamp(2.5rem,7vw,4.2rem)/1.05 Georgia,serif;letter-spacing:-.05em;margin:.5em 0}label,th{font-weight:650}input{width:5em;background:#fffdf7;color:inherit;border:1px solid #8a978c;border-radius:.4rem;font:inherit;padding:.25em .4em}table{width:100%;margin:1.3rem 0;border-collapse:collapse}th,td{text-align:left;padding:.5em .15em;border-bottom:1px solid #cad0c5}section{background:#214c40;border-radius:.8rem;padding:.2rem 1.2rem 1.2rem;color:#fff}h2{margin-bottom:.3em}p{margin:.6em 0}li{margin:.2em 0}
+</style><script src="planner.js" defer></script></head><body><main>
+<h1>Offline Pack Planner</h1><p>Avant le départ, choisissez les fichiers à garder sur votre téléphone. Exemple fictif pour réviser dans le train.</p>
+<label>Place disponible (Mo) <input id="capacity" type="number" min="0" step="1" value="100"></label>
+<p>Adaptez les tailles et donnez à chaque fichier une note d’utilité de 1 à 10.</p>
+<table><thead><tr><th>Ressource</th><th>Taille (Mo)</th><th>Utilité / 10</th></tr></thead><tbody id="catalog"></tbody></table>
+<section aria-live="polite"><h2>À emporter</h2><div id="plan"></div></section>
+</main></body></html>
